@@ -1,0 +1,8 @@
+Lets make a single page app that is deployable on Github pages for the world to use that can do these tasks:
+- Loan payoff calculator
+- Credit card interest calculator
+- Salary → hourly
+- Freelancer tax calculator
+- Inflation adjustment calculator
+
+Make sure they are nicely design with strong vizialization tools!
